@@ -1,0 +1,17 @@
+{
+  "name": "lunch-roulette",
+  "version": "1.0.0",
+  "private": true,
+  "description": "점심 메뉴 룰렛 — 20분 MVP",
+  "scripts": {
+    "lint": "eslint index.html",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "eslint-plugin-html": "^8.0.0",
+    "globals": "^15.0.0"
+  }
+}
